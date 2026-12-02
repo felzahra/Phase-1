@@ -1,0 +1,32 @@
+{
+    "ipv4": [
+        "185[.]220[.]101[.]4",
+        "91[.]198[.]174[.]192"
+    ],
+    "url": [
+        "hxxp://malicious-c2-panel[.]xyz/payload[.]exe",
+        "hxxps://phish-login[.]top/auth"
+    ],
+    "email": [
+        "admin[@]corp-portal[.]com",
+        "attacker[@]evil-domain[.]net"
+    ],
+    "sha256": [
+        "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+    ],
+    "sha1": [
+        "a94a8fe5ccb19ba61c4c0873d391e987982fbbd3"
+    ],
+    "md5": [
+        "5d41402abc4b2a76b9719d911017c592"
+    ],
+    "cve": [
+        "CVE-2024-3094"
+    ],
+    "domain": [
+        "corp-portal[.]com",
+        "evil-domain[.]net",
+        "malicious-c2-panel[.]xyz",
+        "phish-login[.]top"
+    ]
+}

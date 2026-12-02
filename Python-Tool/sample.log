@@ -1,0 +1,6 @@
+2026-12-01 08:14:22 INFO [auth] Failed login attempt from 185.220.101.4 to admin@corp-portal.com
+2026-12-01 08:15:09 WARN [proxy] Blocked connection to http://malicious-c2-panel.xyz/payload.exe from internal host 10.0.10.36
+2026-12-01 08:16:44 ALERT [ids] Exploit attempt matching CVE-2024-3094 detected; payload SHA256: 9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08
+2026-12-01 08:17:10 INFO [mail] Suspicious attachment MD5: 5d41402abc4b2a76b9719d911017c592 sent by attacker@evil-domain.net
+2026-12-01 08:18:05 WARN [fw] Outbound traffic to 91.198.174.192 (SHA1: a94a8fe5ccb19ba61c4c0873d391e987982fbbd3)
+2026-12-01 08:19:30 INFO [web] GET /login?redirect=https://phish-login.top/auth from 192.168.1.50
